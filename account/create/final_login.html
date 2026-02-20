@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Butter Login</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <link rel="icon" href="Logo.png" type="image/png" />
+  <link rel="stylesheet" href="style.css" />
+
+</head>
+<body>
+  <div class="background">
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+    </div>
+  <div class="login-container">
+    <!-- Left form -->
+    <div class="login-form">
+      <h2>Hello there...</h2>
+
+      <form action="/login" method="post">
+        <div class="input-group">
+          <label for="username">Username</label>
+          <input type="username" id="usernme" name="username" placeholder="eg, Mark" required>
+        </div>
+
+        <div class="input-group">
+          <label for="password">Set Password</label>
+          <input type="password" id="password" name="password" placeholder="••••••••" required>
+        </div>
+
+        <div class="input-group">
+          <label for="password">Confirm Password</label>
+          <input type="password" id="password" name="password" placeholder="••••••••" required>
+        </div>
+
+        <button type="submit">Sign In</button>
+      </form>
+  </div>
+</body>
+</html>
